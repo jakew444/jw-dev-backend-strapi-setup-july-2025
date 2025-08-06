@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_elements_nav_items",
+  "info": {
+    "displayName": "Nav Items"
+  },
+  "options": {},
+  "attributes": {
+    "item": {
+      "type": "string"
+    },
+    "isDropdown": {
+      "type": "boolean"
+    },
+    "navLink": {
+      "type": "component",
+      "component": "elements.link",
+      "repeatable": true,
+      "required": false
+    }
+  },
+  "config": {}
+}

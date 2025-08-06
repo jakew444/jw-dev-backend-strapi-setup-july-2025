@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_elements_pods",
+  "info": {
+    "displayName": "Pod"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "copy": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

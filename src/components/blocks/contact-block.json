@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_blocks_contact_blocks",
+  "info": {
+    "displayName": "Contact Block"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

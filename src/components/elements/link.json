@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_elements_links",
+  "info": {
+    "displayName": "Link"
+  },
+  "options": {},
+  "attributes": {
+    "Text": {
+      "type": "string"
+    },
+    "Href": {
+      "type": "string"
+    },
+    "isExternal": {
+      "type": "boolean",
+      "default": false
+    },
+    "buttonColour": {
+      "type": "enumeration",
+      "enum": [
+        "none",
+        "grey",
+        "black",
+        "white"
+      ]
+    }
+  },
+  "config": {}
+}

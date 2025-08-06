@@ -1,0 +1,40 @@
+{
+  "collectionName": "components_blocks_hero_block_s",
+  "info": {
+    "displayName": "Hero Block "
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "cta": {
+      "type": "component",
+      "component": "elements.link",
+      "repeatable": false
+    },
+    "copy": {
+      "type": "blocks"
+    },
+    "mobileNumber": {
+      "type": "string"
+    },
+    "emailAddress": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

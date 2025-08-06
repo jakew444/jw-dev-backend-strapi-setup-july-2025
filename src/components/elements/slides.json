@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_elements_slides",
+  "info": {
+    "displayName": "Slides"
+  },
+  "options": {},
+  "attributes": {
+    "slideImage": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "slideCTA": {
+      "type": "component",
+      "component": "elements.link",
+      "repeatable": false
+    },
+    "slideCopy": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

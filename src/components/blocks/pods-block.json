@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_blocks_pods_blocks",
+  "info": {
+    "displayName": "Pods Block"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "pod": {
+      "type": "component",
+      "component": "elements.pod",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
